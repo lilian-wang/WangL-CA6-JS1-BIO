@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <!-- Required meta tags -->
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+        <meta name="author" content="Lilian">
+        <title>Bear Ninja Hunter</title>
+    </head>
+    <body>
+        <p id="gameOutput"></p>
+        <script type="text/javascript">
+            // Staging Area: declare all variables first
+            let playerName = '';
+            let playerChoice = '';
+            let gameResultMessage = '';
+
+            // Ask user for their name
+            playerName = prompt('Welcome to Bear Hunter Ninja! Please enter your name to get started: ');
+
+            // Display greeting
+            alert(`Hi ${playerName} Let\'s Play!!`);
+
+            // Ask user for character choice
+            playerChoice = prompt('Who are you: Bear, Ninja, or Hunter?');
+
+            // Output results to the HTML page and the console
+            gameResultMessage = `${playerName}, You picked ` + playerChoice + '!<br>The computer picked Bear!';
+            document.getElementById('gameOutput').innerHTML = gameResultMessage;
+            console.log(gameResultMessage.replace('<br>', '\n'));
+        </script>
+    </body>
+</html>
